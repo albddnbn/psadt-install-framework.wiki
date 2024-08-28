@@ -10,7 +10,7 @@ After running the configuration script, the Deploy-AppName.ps1 installation scri
 1. Copy application folder/files to system-wide or user-specific locations.
 2. Create Start Menu and Desktop shortcuts pointing to application executable.
 3. Compile an executable stored in ```C:\WINDOWS\SysWow64\AppName``` that removes applications folders/files/shortcuts from system.
-4. Create entry in Windows Registry citing Application name (DisplayName), and UninstallString (pointing to uninstall executable).  
+4. Create entry in Windows Registry citing Application name (DisplayName), and UninstallString (pointing to uninstall executable) to make 'application' visible and able to be uninstalled through Windows Start > Apps & Features (Installed Apps).
 
 # Walkthroughs
 
