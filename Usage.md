@@ -78,42 +78,42 @@ Used with Application Executable to create a <b>comma-separated list</b> of proc
 </tr>
 
 <tr>
-<td>
-</td>
-<td>Search Registry
+<td> > Search Registry
 </td>
 <td>
 Allows user to search registry if dependency is installed and they'd like to find it's official Display Name.
 </td>
+<td>
+</td>
 </tr>
 
 <tr>
-<td>
-</td>
-<td>Dependency filename
+<td> > Dependency filename
 </td>
 <td>
 Corresponds to dependency .exe or .msi installer file.
 </td>
+<td>
+</td>
 </tr>
 
 <tr>
-<td>
-</td>
-<td>Dependency Application name
+<td> > Dependency Application name
 </td>
 <td>
 Used to check whether dependency is already installed on system.
 </td>
+<td>
+</td>
 </tr>
 
 <tr>
-<td>
-</td>
-<td>Dependency Silent switches
+<td> > Dependency Silent switches
 </td>
 <td>
 Used for silent installation of dependency.
+</td>
+<td>
 </td>
 </tr>
 </table>
